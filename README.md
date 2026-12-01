@@ -9,64 +9,64 @@
 
 # SuliPCTweaker
 
-**Windows settings in one keyboard-driven dashboard.**
+**Diáktól diákoknak. Mert az egérsebességhez ne kelljen megidézni a rendszergazdát.**
 
-Adjust your display, desktop, taskbar, and input settings from the terminal.
+![Windows 10 és 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4)
+![Python 3.10 vagy újabb](https://img.shields.io/badge/Python-3.10%2B-3776AB)
 
-![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4)
-![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB)
-
-[Download](./SuliPCTweaker.cmd) · [Installation](#installation) · [Features](#features) · [Keyboard shortcuts](#keyboard-shortcuts)
+[Letöltés](./SuliPCTweaker.cmd) · [Indítás](#indítás) · [Funkciók](#funkciók) · [Billentyűk](#billentyűk)
 
 </div>
 
-## What is SuliPCTweaker?
+## Mi ez?
 
-SuliPCTweaker groups common Windows tweaks into five tabs and shows current values for many settings. It runs from a single launcher under your Windows user account.
+A sulis gépen az egér úgy vánszorog, mintha hetedik órája lenne, a Gépházhoz meg alig férsz hozzá? Erre készült a **SuliPCTweaker**.
 
-## Installation
+A program egy billentyűzetes menübe gyűjti a diákfiókból is módosítható Windows-beállításokat. Így akkor is beállíthatod például az egér sebességét vagy a sötét témát, ha a Gépházhoz korlátozott a hozzáférésed. A menü a saját fiókod jogosultságaival fut, az iskolai házirend keretein belül.
 
-1. Install [Python 3.10 or later for Windows](https://www.python.org/downloads/windows/). If the installer offers **Add Python to PATH**, enable it.
-2. Open [SuliPCTweaker.cmd](./SuliPCTweaker.cmd) on GitHub and choose **Download raw file**.
-3. Double-click `SuliPCTweaker.cmd` to launch the dashboard.
+## Indítás
 
-The launcher extracts its bundled files to a temporary directory. Administrator access and pip packages are unnecessary. Some options depend on your Windows version, hardware, or system policy.
+1. Kell egy **Windows 10 vagy 11** gép és **Python 3.10 vagy újabb**. Ha még nincs Python a gépen, itt találod. [Python letöltése](https://www.python.org/downloads/windows/)
+2. Nyisd meg a [SuliPCTweaker.cmd](./SuliPCTweaker.cmd) fájlt a GitHubon, és kattints a **Download raw file** gombra.
+3. Kattints duplán a letöltött `SuliPCTweaker.cmd` fájlra.
 
-Run this from Command Prompt in the folder containing the launcher to skip the startup animation.
+Egy `.cmd` fájl, dupla kattintás, kész. Külön telepítő, rendszergazdai jog és pip-csomag nem kell. Sulis gépen a futtatáshoz elérhető Pythonra és a futtatást engedő iskolai házirendre van szükség. Egyes funkciók a géptől és a Windows-verziótól is függenek.
+
+Ha már csöngetnek, az indítóanimációt átugorhatod. Nyiss Parancssort a letöltött fájl mappájában, és futtasd ezt.
 
 ```bat
 SuliPCTweaker.cmd --no-intro
 ```
 
-## Features
+## Funkciók
 
-| Tab | What you can change |
+| Fül | Mire jó? |
 | --- | --- |
-| Display | Scan supported modes and adjust resolution, refresh rate, rotation, software brightness, and night tint. |
-| Appearance | Change light and dark themes, accent colors, and transparency, or set up an image or solid-color wallpaper layer. |
-| Taskbar | Adjust search, auto-hide, File Explorer view, and visual effects. Taskbar options vary by Windows profile. |
-| Input | Adjust mouse acceleration, pointer speed and style, scrolling, mouse buttons, keyboard repeat, and Game Mode. |
-| Presets | Cycle through Gaming, Clean Dark, Night Study, and Defaults. This tab also includes volume, power plans, clipboard clearing, and backup and reset commands. |
+| **Display** | Felbontás, képfrissítés, képernyőforgatás, szoftveres fényerő és éjszakai árnyalat. Megnézheted, mit tud a monitor, mielőtt 144 Hz-et kérsz tőle. |
+| **Appearance** | Világos és sötét téma, kiemelőszínek, átlátszóság és háttérkép. A géptermi neon mellé legalább a Windows lehet sötét. |
+| **Taskbar** | Tálca, kereső, Intéző és vizuális effektek. A fájlkiterjesztéseket is megjelenítheted, ha már volt dolgod `beadando.docx.docx`-szal. |
+| **Input** | Egérsebesség, egérgyorsítás, görgetés, kurzor, billentyűismétlés és Játék mód. |
+| **Presets** | Gaming, Clean Dark, Night Study és Defaults profil, plusz hangerő, energiaséma, vágólaptörlés és mentés. |
 
-## Keyboard shortcuts
+## Billentyűk
 
-| Key | Action |
+| Gomb | Művelet |
 | --- | --- |
-| `A`–`E` | Switch tabs |
-| `↑` / `↓`, then `Enter` | Select and run an action |
-| `1`–`9` | Run an action in the current tab |
-| `L` | View session activity |
-| `F` | Refresh current settings |
-| `O` | Switch between Windows 10 and Windows 11 profiles |
-| `R` | Restart Windows Explorer |
-| `X` | Run the panic failsafe |
-| `Q` | Quit |
+| `A`–`E` | Váltás a fülek között |
+| `↑` / `↓`, majd `Enter` | Művelet kiválasztása és futtatása |
+| `1`–`9` | A fül egyik műveletének közvetlen indítása |
+| `L` | Napló megnyitása |
+| `F` | Aktuális beállítások frissítése |
+| `O` | Váltás a Windows 10 és 11 profil között |
+| `R` | A Windows Intéző újraindítása |
+| `X` | Vészhelyzeti visszaállítás |
+| `Q` | Kilépés |
 
-## Display rollback and backups
+## Ha a monitor megsértődik
 
-- When a display change opens the confirmation prompt, press `Y` within 10 seconds to keep it. Press `N` or `Esc`, or let the timer expire, to revert.
-- The app creates an initial snapshot if one does not already exist. **Presets → Save backup snapshot** overwrites `%LOCALAPPDATA%\Win11Tui_Backup.txt` with the current display mode, selected mouse and keyboard settings, and visual effects settings.
-- **Presets → Restore saved backup** restores those saved settings, resets software brightness and tint, and clears the wallpaper layer. The panic failsafe falls back to stock defaults if the snapshot is missing.
+Ha kijelzőmód-váltás után megjelenik a megerősítés, **10 másodperced van** `Y`-nal megtartani az új módot. `N`, `Esc` vagy a visszaszámlálás vége visszahozza az előzőt.
+
+A **Presets → Save backup snapshot** elmenti a kijelzőmódot, néhány egér- és billentyűzetbeállítást, valamint a vizuális effekteket. A **Restore saved backup** visszaállítja ezeket. Ha gyorsan kell a mentőöv, nyomj `X`-et.
 
 <div align="center">
 
